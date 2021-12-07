@@ -1,4 +1,4 @@
-1. Bump version of `package.json`
+1. Bump package version
     ```sh
     # bump major version
     npm version major
