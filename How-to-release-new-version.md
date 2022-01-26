@@ -7,8 +7,7 @@
     # bump patch version
     npm version patch
     ```
-2. Bump version of `src/app.ts`
-3. Publish to npm
+2. Publish to npm
     ```sh
     npm publish
     ```
