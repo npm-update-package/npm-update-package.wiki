@@ -7,7 +7,11 @@
     # bump patch version
     npm version patch
     ```
-2. Publish to npm
+2. Push to remote repository
+    ```sh
+    git push
+    ```
+3. Publish to npm
     ```sh
     npm publish
     ```
