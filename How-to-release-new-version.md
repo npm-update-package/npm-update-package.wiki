@@ -1,3 +1,9 @@
+## Update badges
+
+```sh
+npm run badges
+```
+
 ## Bump package version
 
 ```sh
