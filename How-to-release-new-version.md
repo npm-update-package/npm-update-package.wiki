@@ -1,4 +1,5 @@
 ## Bump package version
+
 ```sh
 # bump major version
 npm version major
@@ -8,7 +9,7 @@ npm version minor
 npm version patch
 ```
 
-## Push to remote repository
+## Push to GitHub
 
 ```sh
 git push
