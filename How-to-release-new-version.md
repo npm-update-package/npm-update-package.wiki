@@ -1,3 +1,10 @@
+## Pull latest codes
+
+```sh
+git switch master
+git pull
+```
+
 ## Update badges
 
 ```sh
