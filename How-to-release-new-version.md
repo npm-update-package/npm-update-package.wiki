@@ -1,4 +1,4 @@
-## Pull latest codes from maste branch
+## Pull latest codes from master branch
 
 ```sh
 git switch master
@@ -11,14 +11,14 @@ git pull
 npm run badges
 ```
 
-## Bump package version
+## Bump up package version
 
 ```sh
-# bump major version
+# bump up major version
 npm version major
-# bump minor version
+# bump up minor version
 npm version minor
-# bump patch version
+# bump up patch version
 npm version patch
 ```
 
