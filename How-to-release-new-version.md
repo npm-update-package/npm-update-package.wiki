@@ -33,3 +33,9 @@ git push
 ```sh
 npm publish
 ```
+
+<!--
+## Publish Release
+
+TODO: Write how to create a new release
+-->
