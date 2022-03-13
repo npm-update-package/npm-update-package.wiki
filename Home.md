@@ -1,1 +1,1 @@
-Welcome to the npm-update-package wiki!
+- [[How to release new version|How-to-release-new-version]]
