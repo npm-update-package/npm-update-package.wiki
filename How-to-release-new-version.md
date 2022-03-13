@@ -1,4 +1,4 @@
-## Pull latest codes
+## Pull latest codes from maste branch
 
 ```sh
 git switch master
