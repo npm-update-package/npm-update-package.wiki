@@ -5,12 +5,6 @@ git switch master
 git pull
 ```
 
-## Update badges
-
-```sh
-npm run badges
-```
-
 ## Bump up package version
 
 ```sh
