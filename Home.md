@@ -1,1 +1,2 @@
+- [[How to add new option|How-to-add-new-option]]
 - [[How to release new version|How-to-release-new-version]]
