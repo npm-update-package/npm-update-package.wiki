@@ -1,11 +1,11 @@
-## Pull latest codes from master branch
+- Pull latest codes from master branch
 
 ```sh
 git switch master
 git pull
 ```
 
-## Bump up package version
+- Bump up package version
 
 ```sh
 # bump up major version
@@ -16,20 +16,20 @@ npm version minor
 npm version patch
 ```
 
-## Push to GitHub
+- Push to GitHub
 
 ```sh
 git push
 ```
 
-## Publish to npm
+- Publish to npm
 
 ```sh
 npm publish
 ```
 
 <!--
-## Publish Release
+- Publish Release
 
 TODO: Write how to create a new release
 -->
