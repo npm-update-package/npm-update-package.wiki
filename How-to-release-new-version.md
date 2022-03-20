@@ -29,4 +29,4 @@ npm publish
 ```
 
 - [Publish Release](https://github.com/npm-update-package/npm-update-package/releases/new)
-  - Use [Auto-generate release notes]()
+  - Use [Auto-generate release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
