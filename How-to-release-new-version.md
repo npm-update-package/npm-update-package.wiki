@@ -28,8 +28,4 @@ git push
 npm publish
 ```
 
-<!--
-- Publish Release
-
-TODO: Write how to create a new release
--->
+- [Publish Release](https://github.com/npm-update-package/npm-update-package/releases/new)
