@@ -42,5 +42,5 @@ git pull
 npm publish
 ```
 
-- [Publish Release](https://github.com/npm-update-package/npm-update-package/releases/new)
+- [Publish Release](https://github.com/npm-update-package/npm-update-package/releases/new) on GitHub
   - Use [Auto-generate release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes)
