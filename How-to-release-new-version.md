@@ -5,7 +5,7 @@ git switch master
 git pull
 ```
 
-- Create new branch
+- Create new branch for release
 
 ```sh
 git checkout -b release
