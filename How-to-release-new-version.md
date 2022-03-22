@@ -11,7 +11,7 @@ git pull
 git checkout -b release
 ```
 
-- Bump up package version
+- Bump up package version according to [SemVer](https://semver.org/)
 
 ```sh
 # bump up major version
