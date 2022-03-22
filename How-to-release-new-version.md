@@ -5,6 +5,12 @@ git switch master
 git pull
 ```
 
+- Create new branch
+
+```sh
+git checkout -b release
+```
+
 - Bump up package version
 
 ```sh
@@ -16,10 +22,18 @@ npm version minor
 npm version patch
 ```
 
-- Push to GitHub
+- Push branch to GitHub
 
 ```sh
-git push
+git push --set-upstream origin release
+```
+
+- Create PR and merge it on GitHub
+- Pull latest codes from master branch
+
+```sh
+git switch master
+git pull
 ```
 
 - Publish to npm
