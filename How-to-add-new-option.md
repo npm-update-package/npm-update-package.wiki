@@ -1,3 +1,0 @@
-- Add option to `cliOptions` of `cliOptions.ts`
-- Add type definition for option to `Options` of `Options.ts`
-- Add document for option to `Options` section of `README.md`
